@@ -7,6 +7,8 @@ You send every message yourself, from your own Signal.
 
 **Live:** https://tend.n8builds.dev
 
+**Updates:** https://n8builds.dev/upcoming?interest=tend#tend
+
 Tend is an independent project and is not affiliated with Signal.
 
 ## How it works
