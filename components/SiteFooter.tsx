@@ -23,6 +23,9 @@ export function SiteFooter({ wide = false }: { wide?: boolean }) {
           <a href="https://github.com/n8watkins/tend" className="hover:text-ink hover:underline">
             Source code
           </a>
+          <a href="https://n8builds.dev/upcoming?interest=tend#tend" className="hover:text-ink hover:underline">
+            Get updates on n8builds.dev
+          </a>
         </nav>
       </div>
       <p className="mt-4 text-xs">Tend is an independent project for Signal users. It is not made by or affiliated with Signal.</p>
